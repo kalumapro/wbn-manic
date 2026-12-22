@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Meta Pixel Code (PXBLC - MAN IC) -->
   <script>
@@ -34,31 +34,27 @@
 
   <style>
     :root {
-      --emerald-950: #022c22;
-      --emerald-900: #064e3b;
-      --emerald-800: #065f46;
-      --emerald-700: #047857;
-      --emerald-600: #059669;
-      --emerald-50: #ecfdf5;
-      --gold-500: #f59e0b;
-      --gold-600: #d97706;
-      --gold-100: #fef3c7;
-      --red-600: #dc2626;
-      --red-50: #fef2f2;
-      --slate-900: #0f172a;
-      --slate-700: #334155;
-      --slate-600: #475569;
-      --slate-200: #e2e8f0;
-      --slate-100: #f1f5f9;
-      --white: #ffffff;
+      --navy: #0A1A2F;
+      --navy2: #13294A;
+      --cyan: #0891B2;
+      --cyan-d: #0E7490;
+      --cyan-l: #E6F6FA;
+      --yellow: #FACC15;
+      --ink: #0A0A0A;
+      --muted: #4B5563;
+      --line: #E5E7EB;
+      --soft: #F3F5F7;
+      --green: #22C55E;
+      --red: #DC2626;
+      --white: #FFFFFF;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      color: var(--slate-900);
-      background-color: #f8fafc;
+      font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background-color: var(--white);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       padding-bottom: 72px;
@@ -67,30 +63,33 @@
 
     .container {
       width: 100%;
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
     /* Top Urgency Bar */
     .topbar {
-      background: #991b1b;
-      color: #fef2f2;
+      background: var(--navy);
+      color: var(--white);
       text-align: center;
       font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
+      font-weight: 600;
+      letter-spacing: 0.01em;
       padding: 10px 14px;
     }
-    .topbar span { color: #fde047; }
+    .topbar strong { color: var(--yellow); }
 
-    /* Brand Bar */
-    .brandbar {
-      background: var(--emerald-950);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    /* Navbar */
+    .navbar {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
       padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
     }
-    .brandbar-inner {
+    .navbar-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -100,48 +99,40 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--white);
-      font-weight: 800;
-      font-size: 15px;
-      letter-spacing: -0.01em;
+      text-decoration: none;
     }
-    .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
-      color: #111827;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
+    .brand-logo img {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+    .nav-cta {
+      background: var(--cyan);
+      color: var(--white);
       font-size: 13px;
-      flex-shrink: 0;
-    }
-    .brand-since {
-      font-size: 11.5px;
       font-weight: 700;
-      color: #a7f3d0;
-      background: rgba(255, 255, 255, 0.08);
-      padding: 5px 11px;
-      border-radius: 999px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      text-decoration: none;
       white-space: nowrap;
+      transition: background 0.15s ease;
     }
+    .nav-cta:hover { background: var(--cyan-d); }
 
-    /* Hero */
+    /* Hero (BLC White -> Ice Cyan style) */
     .hero {
-      background: linear-gradient(160deg, var(--emerald-900) 0%, var(--emerald-950) 100%);
-      color: var(--white);
-      padding: 38px 0 48px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 60%, #F4FBFD 100%);
+      padding: 36px 0 46px;
+      border-bottom: 1px solid var(--line);
       text-align: center;
     }
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      color: #fde68a;
+      background: var(--cyan-l);
+      border: 1px solid rgba(8, 145, 178, 0.25);
+      color: var(--cyan-d);
       font-size: 12px;
       font-weight: 700;
       padding: 6px 14px;
@@ -149,68 +140,75 @@
       margin-bottom: 16px;
     }
     .hero h1 {
-      font-size: clamp(25px, 5vw, 37px);
+      font-size: clamp(26px, 5vw, 40px);
       font-weight: 800;
+      color: var(--navy);
       line-height: 1.22;
-      margin-bottom: 14px;
-      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      letter-spacing: -0.025em;
     }
-    .hero h1 span { color: #fbbf24; }
+    .hl {
+      background: linear-gradient(transparent 62%, var(--yellow) 62%);
+      padding: 0 3px;
+    }
     .hero p {
       font-size: clamp(15px, 3vw, 17px);
-      color: #d1fae5;
-      max-width: 620px;
+      color: var(--muted);
+      max-width: 630px;
       margin: 0 auto 22px;
     }
 
     .urgency-pill {
       display: inline-block;
-      background: rgba(220, 38, 38, 0.22);
-      border: 1px solid rgba(248, 113, 113, 0.55);
-      color: #fecaca;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
       font-size: 13px;
-      font-weight: 600;
-      padding: 9px 16px;
-      border-radius: 10px;
+      font-weight: 500;
+      padding: 10px 16px;
+      border-radius: 12px;
       margin-bottom: 24px;
-      max-width: 600px;
+      max-width: 620px;
     }
-    .urgency-pill strong { color: #ffffff; }
+    .urgency-pill strong { color: var(--red); }
 
     .btn-primary {
       display: inline-block;
-      background: linear-gradient(180deg, var(--gold-500) 0%, var(--gold-600) 100%);
-      color: #111827;
-      font-weight: 800;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
       font-size: 16px;
-      padding: 16px 28px;
+      padding: 16px 30px;
       border-radius: 12px;
       text-decoration: none;
-      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 12px 26px rgba(10, 26, 47, 0.22);
+      transition: transform 0.15s ease, background 0.15s ease;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(245, 158, 11, 0.45); }
+    .btn-primary:hover {
+      background: var(--navy2);
+      transform: translateY(-2px);
+    }
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px 18px;
+      gap: 10px 20px;
       margin-top: 18px;
       font-size: 13px;
-      color: #a7f3d0;
-      font-weight: 500;
+      color: var(--navy2);
+      font-weight: 600;
     }
 
     /* Trust Strip */
     .trust-strip {
-      background: var(--white);
-      border-bottom: 1px solid var(--slate-200);
-      padding: 18px 0;
+      background: var(--navy);
+      color: var(--white);
+      padding: 20px 0;
     }
     .trust-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 14px;
       text-align: center;
     }
     @media (min-width: 640px) {
@@ -218,52 +216,53 @@
     }
     .trust-item strong {
       display: block;
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 800;
-      color: var(--emerald-800);
+      color: var(--yellow);
     }
     .trust-item span {
       font-size: 12px;
-      color: var(--slate-600);
-      font-weight: 600;
+      color: #CBD5E1;
+      font-weight: 500;
     }
 
     /* Sections */
-    .section { padding: 36px 0; }
+    .section { padding: 40px 0; }
+    .section-soft { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .section-title {
-      font-size: clamp(20px, 4vw, 25px);
+      font-size: clamp(20px, 4vw, 26px);
       font-weight: 800;
-      color: var(--slate-900);
+      color: var(--navy);
       text-align: center;
       margin-bottom: 8px;
-      letter-spacing: -0.015em;
+      letter-spacing: -0.02em;
     }
     .section-sub {
       text-align: center;
-      color: var(--slate-600);
+      color: var(--muted);
       font-size: 15px;
       margin-bottom: 24px;
     }
 
     /* Urgency Alert Box */
     .alert-box {
-      background: var(--red-50);
-      border: 1.5px solid #fecaca;
-      border-left: 5px solid var(--red-600);
+      background: #FEF2F2;
+      border: 1.5px solid #FECACA;
+      border-left: 5px solid var(--red);
       border-radius: 14px;
       padding: 20px;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
     .alert-box h3 {
       font-size: 16px;
       font-weight: 800;
-      color: #991b1b;
+      color: #991B1B;
       margin-bottom: 8px;
     }
     .alert-box ul {
       padding-left: 18px;
       font-size: 14px;
-      color: #7f1d1d;
+      color: #7F1D1D;
     }
     .alert-box li { margin-bottom: 6px; }
     .alert-box li:last-child { margin-bottom: 0; }
@@ -278,40 +277,41 @@
     }
     .card {
       background: var(--white);
-      border: 1px solid var(--slate-200);
+      border: 1px solid var(--line);
       border-radius: 14px;
       padding: 20px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+      box-shadow: 0 4px 12px rgba(10, 26, 47, 0.04);
     }
     .card-icon {
       width: 38px;
       height: 38px;
       border-radius: 10px;
-      background: var(--emerald-50);
-      color: var(--emerald-700);
+      background: var(--cyan-l);
+      color: var(--cyan-d);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 18px;
+      font-size: 17px;
       margin-bottom: 12px;
     }
-    .card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
-    .card p { font-size: 13.5px; color: var(--slate-600); }
+    .card h3 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); }
 
     /* Material list */
     .benefit-box {
       background: var(--white);
-      border: 1px solid var(--slate-200);
+      border: 1px solid var(--line);
       border-radius: 16px;
       padding: 24px;
+      box-shadow: 0 6px 18px rgba(10, 26, 47, 0.04);
     }
     .benefit-item {
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--slate-100);
+      padding: 13px 0;
+      border-bottom: 1px solid var(--soft);
     }
     .benefit-item:last-child { border-bottom: none; padding-bottom: 0; }
     .benefit-item:first-child { padding-top: 0; }
@@ -320,7 +320,7 @@
       width: 24px;
       height: 24px;
       border-radius: 999px;
-      background: var(--emerald-700);
+      background: var(--cyan);
       color: var(--white);
       font-size: 13px;
       font-weight: 800;
@@ -329,58 +329,60 @@
       justify-content: center;
       margin-top: 2px;
     }
-    .benefit-item strong { display: block; font-size: 15px; color: var(--slate-900); margin-bottom: 2px; }
-    .benefit-item span { font-size: 13.5px; color: var(--slate-600); }
+    .benefit-item strong { display: block; font-size: 15px; color: var(--navy); margin-bottom: 2px; }
+    .benefit-item span { font-size: 13.5px; color: var(--muted); }
 
     /* BLC Credibility Box */
     .blc-box {
-      background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%);
-      border: 1px solid #a7f3d0;
+      background: var(--cyan-l);
+      border: 1px solid rgba(8, 145, 178, 0.25);
       border-radius: 16px;
       padding: 22px;
-      margin-top: 24px;
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
     .blc-box h3 {
       font-size: 16px;
       font-weight: 800;
-      color: var(--emerald-900);
-      margin-bottom: 8px;
+      color: var(--navy);
     }
     .blc-box p {
       font-size: 14px;
-      color: var(--slate-700);
+      color: var(--navy2);
     }
 
     /* Form Box */
-    .form-section { padding: 12px 0 56px; }
+    .form-section { padding: 40px 0 56px; background: var(--white); }
     .form-card {
       background: var(--white);
-      border: 2px solid var(--emerald-700);
+      border: 2px solid var(--navy);
       border-radius: 18px;
       padding: 28px 20px;
-      box-shadow: 0 18px 40px rgba(6, 78, 59, 0.12);
+      box-shadow: 0 20px 44px rgba(10, 26, 47, 0.1);
     }
     @media (min-width: 640px) { .form-card { padding: 34px 32px; } }
     .form-header { text-align: center; margin-bottom: 22px; }
     .form-header .pill {
       display: inline-block;
-      background: #fef3c7;
-      color: #92400e;
+      background: var(--yellow);
+      color: var(--navy);
       font-size: 12px;
       font-weight: 800;
-      padding: 5px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 10px;
     }
-    .form-header h2 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
-    .form-header p { font-size: 14px; color: var(--slate-600); }
+    .form-header h2 { font-size: 22px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .form-header p { font-size: 14px; color: var(--muted); }
 
     .field { margin-bottom: 18px; }
     .field label {
       display: block;
       font-size: 14px;
       font-weight: 700;
-      color: var(--slate-900);
+      color: var(--navy);
       margin-bottom: 7px;
     }
     .field input[type="text"],
@@ -389,16 +391,16 @@
       padding: 13px 14px;
       font-size: 15px;
       font-family: inherit;
-      border: 1.5px solid #cbd5e1;
+      border: 1.5px solid #CBD5E1;
       border-radius: 10px;
       outline: none;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
     .field input:focus {
-      border-color: var(--emerald-700);
-      box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.14);
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.15);
     }
-    .hint { font-size: 12px; color: var(--slate-600); margin-top: 5px; }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 5px; }
 
     /* Kelas Radio Pills */
     .kelas-grid {
@@ -411,27 +413,27 @@
       display: block;
       text-align: center;
       padding: 12px 8px;
-      border: 1.5px solid #cbd5e1;
+      border: 1.5px solid #CBD5E1;
       border-radius: 10px;
       font-size: 14px;
       font-weight: 700;
-      color: var(--slate-700);
+      color: var(--navy2);
       cursor: pointer;
       margin-bottom: 0;
       transition: all 0.15s ease;
     }
     .kelas-option input:checked + label {
-      background: var(--emerald-50);
-      border-color: var(--emerald-700);
-      color: var(--emerald-900);
-      box-shadow: 0 0 0 2px rgba(4, 120, 87, 0.15);
+      background: var(--cyan-l);
+      border-color: var(--cyan);
+      color: var(--navy);
+      box-shadow: 0 0 0 2px rgba(8, 145, 178, 0.18);
     }
 
     .error-msg {
       display: none;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #b91c1c;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #B91C1C;
       font-size: 13px;
       font-weight: 600;
       padding: 10px 12px;
@@ -441,7 +443,7 @@
 
     .btn-submit {
       width: 100%;
-      background: linear-gradient(180deg, var(--emerald-600) 0%, var(--emerald-800) 100%);
+      background: var(--cyan);
       color: var(--white);
       border: none;
       border-radius: 12px;
@@ -450,26 +452,27 @@
       font-size: 16px;
       font-weight: 800;
       cursor: pointer;
-      box-shadow: 0 10px 22px rgba(6, 95, 70, 0.25);
-      transition: opacity 0.15s ease, transform 0.15s ease;
+      box-shadow: 0 10px 22px rgba(8, 145, 178, 0.28);
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .btn-submit:hover { opacity: 0.96; transform: translateY(-1px); }
+    .btn-submit:hover { background: var(--cyan-d); transform: translateY(-1px); }
     .btn-submit:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
 
     .cs-note {
       text-align: center;
       font-size: 12.5px;
-      color: var(--slate-600);
+      color: var(--muted);
       margin-top: 14px;
     }
 
     footer {
+      background: var(--navy);
+      color: #CBD5E1;
       text-align: center;
-      padding: 22px 16px 36px;
+      padding: 24px 16px 34px;
       font-size: 12.5px;
-      color: var(--slate-600);
-      border-top: 1px solid var(--slate-200);
     }
+    footer strong { color: var(--white); }
 
     /* Sticky Mobile CTA */
     .mobile-sticky {
@@ -477,9 +480,9 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(255, 255, 255, 0.96);
+      background: rgba(255, 255, 255, 0.97);
       backdrop-filter: blur(8px);
-      border-top: 1px solid var(--slate-200);
+      border-top: 1px solid var(--line);
       padding: 10px 16px;
       z-index: 50;
       display: flex;
@@ -491,17 +494,17 @@
     .mobile-sticky-text {
       font-size: 12px;
       font-weight: 700;
-      color: var(--slate-900);
+      color: var(--navy);
       line-height: 1.3;
     }
     .mobile-sticky-text span {
       display: block;
-      color: var(--red-600);
+      color: var(--red);
       font-size: 11px;
     }
     .mobile-sticky a {
-      background: var(--gold-500);
-      color: #111827;
+      background: var(--cyan);
+      color: var(--white);
       font-weight: 800;
       font-size: 13px;
       padding: 10px 16px;
@@ -514,32 +517,31 @@
 <body>
 
   <div class="topbar">
-    ⚠️ PERHATIAN ORANG TUA: <span>Pendaftaran SNPDB MAN IC 2027 Segera Dibuka Awal Tahun</span> — Kuota Tiket Prioritas Terbatas!
+    ⚠️ PERHATIAN ORANG TUA: <strong>Pendaftaran SNPDB MAN IC 2027 Segera Dibuka Awal Tahun</strong> — Kuota Webinar Terbatas!
   </div>
 
-  <div class="brandbar">
-    <div class="container brandbar-inner">
-      <div class="brand-logo">
-        <div class="brand-mark">BLC</div>
-        <span>Bintaro Learning Center</span>
-      </div>
-      <div class="brand-since">Sejak 2008 • Se-Indonesia</div>
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="#form-daftar" class="brand-logo">
+        <img src="https://analytics-cpns.bintarolc.co.id/blc-assets/assets/blc-logo-nav.png" alt="Bintaro Learning Center (BLC)" />
+      </a>
+      <a href="#form-daftar" class="nav-cta">Daftar Gratis →</a>
     </div>
-  </div>
+  </nav>
 
   <header class="hero">
     <div class="container">
       <div class="badge">🎓 WEBINAR EKSKLUSIF ORANG TUA &amp; SISWA SMP/MTs (GRATIS)</div>
-      <h1>Jangan Tunggu Mepet Seleksi! Strategi Terukur Lolos <span>MAN Insan Cendekia 2027</span></h1>
+      <h1>Jangan Tunggu Mepet Seleksi! Strategi Terukur Lolos <span class="hl">MAN Insan Cendekia 2027</span></h1>
       <p>
-        Pendaftaran SNPDB MAN IC biasanya dibuka <strong>Januari–Februari</strong>. Bersama <strong>Bintaro Learning Center (BLC)</strong>, pahami peta persaingan, pola soal penalaran tinggi, dan strategi persiapan sejak kelas 7, 8, maupun 9.
+        Pendaftaran SNPDB MAN IC umumnya dibuka <strong>Januari–Februari</strong>. Bersama <strong>Bintaro Learning Center (BLC)</strong>, pahami peta persaingan, pola soal penalaran tinggi, dan strategi persiapan sejak kelas 7, 8, maupun 9.
       </p>
 
       <div class="urgency-pill">
         ⏳ <strong>Kenapa Harus Daftar Sekarang?</strong> Untuk siswa kelas 9 waktu persiapan tinggal hitungan minggu. Untuk kelas 7 &amp; 8, ini momentum emas mencuri start sebelum materi menumpuk.
       </div>
       <br />
-      <a href="#form-daftar" class="btn-primary">Amankan Tiket Prioritas Gratis →</a>
+      <a href="#form-daftar" class="btn-primary">Daftar Webinar Gratis Sekarang →</a>
       <div class="hero-meta">
         <span>✓ 100% Gratis</span>
         <span>✓ Khusus Kelas 7, 8, &amp; 9</span>
@@ -575,8 +577,8 @@
         <div class="alert-box">
           <h3>⚠️ Realita Ketatnya Seleksi MAN Insan Cendekia</h3>
           <ul>
-            <li><strong>Ribuan pendaftar terbaik</strong> dari seluruh Indonesia memperebutkan kursi terbatas di setiap kampus MAN IC (jalur Tes maupun Prestasi).</li>
-            <li><strong>Nilai rapor tinggi saja tidak menjamin lolos</strong> — soal SNPDB menguji penalaran tingkat tinggi (literasi, numerasi, sains, &amp; kepribadian/keislaman).</li>
+            <li><strong>Ribuan pendaftar terbaik</strong> dari seluruh Indonesia memperebutkan kursi terbatas di setiap kampus MAN IC (Jalur Tes maupun Prestasi).</li>
+            <li><strong>Nilai rapor tinggi saja tidak menjamin lolos</strong> — soal SNPDB menguji penalaran tingkat tinggi (literasi, numerasi, sains, &amp; keislaman).</li>
             <li><strong>Kesalahan paling sering orang tua:</strong> baru mencari strategi di detik terakhir saat pendaftaran sudah dibuka.</li>
           </ul>
         </div>
@@ -603,7 +605,7 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top: 4px;">
+    <section class="section section-soft">
       <div class="container">
         <h2 class="section-title">Apa yang Akan Ayah/Bunda Dapatkan di Webinar BLC?</h2>
         <p class="section-sub">Dibawakan berdasarkan pengalaman Bintaro Learning Center mendampingi ribuan peserta seleksi ketat nasional:</p>
@@ -651,9 +653,9 @@
       <div class="container">
         <div class="form-card">
           <div class="form-header">
-            <span class="pill">⏳ KUOTA TIKET PRIORITAS TERBATAS • GRATIS</span>
+            <span class="pill">⏳ KUOTA WEBINAR TERBATAS! • GRATIS</span>
             <h2>Daftar Webinar MAN IC 2027 Sekarang</h2>
-            <p>Lengkapi data di bawah untuk mendapatkan <strong>Nomor Tiket Prioritas (`MANIC-XXXX`)</strong> dan konfirmasi jadwal dari Admin CS BLC.</p>
+            <p>Lengkapi data di bawah untuk mendapatkan <strong>Nomor Tiket Prioritas (MANIC-XXXX)</strong> dan konfirmasi jadwal dari Admin CS BLC.</p>
           </div>
 
           <form id="leadForm" novalidate>
@@ -689,7 +691,7 @@
             <div id="errorBox" class="error-msg"></div>
 
             <button type="submit" id="submitBtn" class="btn-submit">
-              Amankan Tiket Prioritas Gratis Sekarang →
+              Daftar Webinar Sekarang →
             </button>
 
             <p class="cs-note">
@@ -710,7 +712,7 @@
   <div class="mobile-sticky">
     <div class="mobile-sticky-text">
       Webinar MAN IC 2027 (BLC)
-      <span>⏳ Kuota Tiket Prioritas Terbatas</span>
+      <span>⏳ Kuota Webinar Terbatas!</span>
     </div>
     <a href="#form-daftar">Daftar Gratis →</a>
   </div>

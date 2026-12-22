@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Registrasi Berhasil! — Webinar MAN IC 2027</title>
+  <title>Registrasi Berhasil! — Bintaro Learning Center (BLC)</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Meta Pixel Code (PXBLC - MAN IC) -->
   <script>
@@ -30,26 +30,26 @@
 
   <style>
     :root {
-      --emerald-950: #022c22;
-      --emerald-900: #064e3b;
-      --emerald-700: #047857;
-      --emerald-50: #ecfdf5;
-      --wa-green: #16a34a;
-      --wa-green-dark: #15803d;
-      --gold-500: #f59e0b;
-      --gold-100: #fef3c7;
-      --slate-900: #0f172a;
-      --slate-700: #334155;
-      --slate-600: #475569;
-      --slate-200: #e2e8f0;
-      --white: #ffffff;
+      --navy: #0A1A2F;
+      --navy2: #13294A;
+      --cyan: #0891B2;
+      --cyan-d: #0E7490;
+      --cyan-l: #E6F6FA;
+      --yellow: #FACC15;
+      --wa-green: #16A34A;
+      --wa-green-dark: #15803D;
+      --ink: #0A0A0A;
+      --muted: #4B5563;
+      --line: #E5E7EB;
+      --soft: #F3F5F7;
+      --white: #FFFFFF;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: linear-gradient(180deg, #ecfdf5 0%, #f8fafc 45%);
-      color: var(--slate-900);
+      font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #F4FBFD 0%, #FFFFFF 55%);
+      color: var(--ink);
       min-height: 100vh;
       display: flex;
       align-items: center;
@@ -63,23 +63,33 @@
       width: 100%;
       max-width: 560px;
       background: var(--white);
-      border: 1px solid var(--slate-200);
+      border: 1px solid var(--line);
       border-radius: 20px;
-      padding: 32px 24px;
-      box-shadow: 0 20px 45px rgba(6, 78, 59, 0.1);
+      padding: 30px 22px;
+      box-shadow: 0 20px 45px rgba(10, 26, 47, 0.08);
       text-align: center;
     }
-    @media (min-width: 600px) { .card { padding: 40px 36px; } }
+    @media (min-width: 600px) { .card { padding: 38px 36px; } }
+
+    .logo-wrap {
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .logo-wrap img {
+      height: 36px;
+      width: auto;
+    }
 
     .success-icon {
-      width: 64px;
-      height: 64px;
-      margin: 0 auto 16px;
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 14px;
       border-radius: 999px;
-      background: var(--emerald-50);
-      border: 2px solid #a7f3d0;
-      color: var(--emerald-700);
-      font-size: 30px;
+      background: var(--cyan-l);
+      border: 2px solid rgba(8, 145, 178, 0.3);
+      color: var(--cyan-d);
+      font-size: 28px;
       font-weight: 800;
       display: flex;
       align-items: center;
@@ -92,8 +102,8 @@
       font-weight: 800;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--emerald-700);
-      background: var(--emerald-50);
+      color: var(--cyan-d);
+      background: var(--cyan-l);
       padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 10px;
@@ -102,31 +112,29 @@
     h1 {
       font-size: clamp(24px, 5vw, 30px);
       font-weight: 800;
-      color: var(--slate-900);
+      color: var(--navy);
       margin-bottom: 8px;
       letter-spacing: -0.02em;
     }
 
     .lead-text {
       font-size: 15px;
-      color: var(--slate-600);
+      color: var(--muted);
       margin-bottom: 22px;
     }
 
     .ticket-box {
-      background: linear-gradient(135deg, var(--emerald-900) 0%, var(--emerald-950) 100%);
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
       color: var(--white);
       border-radius: 16px;
       padding: 20px 18px;
       margin-bottom: 22px;
       text-align: left;
-      position: relative;
-      overflow: hidden;
     }
     .ticket-badge {
       display: inline-block;
-      background: var(--gold-500);
-      color: #111827;
+      background: var(--yellow);
+      color: var(--navy);
       font-size: 11px;
       font-weight: 800;
       letter-spacing: 0.06em;
@@ -143,17 +151,17 @@
       font-size: 13.5px;
     }
     .ticket-row:last-child { border-bottom: none; padding-bottom: 0; }
-    .ticket-row span { color: #a7f3d0; }
+    .ticket-row span { color: #CBD5E1; }
     .ticket-row strong { color: var(--white); font-weight: 700; text-align: right; }
     .ticket-code {
-      color: #fde68a !important;
+      color: var(--yellow) !important;
       font-size: 16px;
       letter-spacing: 0.04em;
     }
 
     .next-step {
-      background: #f8fafc;
-      border: 1px solid var(--slate-200);
+      background: var(--soft);
+      border: 1px solid var(--line);
       border-radius: 14px;
       padding: 18px;
       margin-bottom: 22px;
@@ -162,12 +170,12 @@
     .next-step h2 {
       font-size: 15px;
       font-weight: 800;
-      color: var(--slate-900);
+      color: var(--navy);
       margin-bottom: 6px;
     }
     .next-step p {
       font-size: 14px;
-      color: var(--slate-700);
+      color: var(--muted);
       margin-bottom: 8px;
     }
     .next-step p:last-child { margin-bottom: 0; }
@@ -178,14 +186,14 @@
       justify-content: center;
       gap: 10px;
       width: 100%;
-      background: linear-gradient(180deg, #22c55e 0%, var(--wa-green) 100%);
+      background: linear-gradient(180deg, #22C55E 0%, var(--wa-green) 100%);
       color: var(--white);
       text-decoration: none;
       font-weight: 800;
       font-size: 16px;
       padding: 16px 20px;
       border-radius: 12px;
-      box-shadow: 0 12px 26px rgba(22, 163, 74, 0.32);
+      box-shadow: 0 12px 26px rgba(22, 163, 74, 0.3);
       transition: transform 0.15s ease, background 0.15s ease;
     }
     .btn-wa:hover {
@@ -195,7 +203,7 @@
 
     .btn-subtext {
       font-size: 12.5px;
-      color: var(--slate-600);
+      color: var(--muted);
       margin-top: 10px;
     }
   </style>
@@ -203,7 +211,9 @@
 <body>
 
   <main class="card">
-    <div style="font-size:12px;font-weight:800;color:#065f46;margin-bottom:14px;letter-spacing:0.03em;">BINTARO LEARNING CENTER (BLC)</div>
+    <div class="logo-wrap">
+      <img src="https://analytics-cpns.bintarolc.co.id/blc-assets/assets/blc-logo-nav.png" alt="Bintaro Learning Center (BLC)" />
+    </div>
     <div class="success-icon">✓</div>
     <div class="eyebrow">WEBINAR REGISTRATION</div>
     <h1>Registrasi Berhasil!</h1>
@@ -268,12 +278,11 @@
       document.getElementById('dispNama').textContent = nama;
       document.getElementById('dispWa').textContent = wa;
 
-      // Tembak CompleteRegistration hanya 1x per tiket
       try {
         const crKey = 'cr_fired_' + tiket;
         if (!sessionStorage.getItem(crKey) && typeof fbq === 'function') {
           fbq('track', 'CompleteRegistration', {
-            content_name: 'Webinar Strategi Lolos MAN IC 2027',
+            content_name: 'Webinar Strategi Lolos MAN IC 2027 - BLC',
             status: 'registered'
           });
           sessionStorage.setItem(crKey, '1');
@@ -284,7 +293,6 @@
         }
       }
 
-      // Susun pesan WhatsApp otomatis untuk Admin Lhia
       const message =
         'Halo Admin Lhia! 👋\n' +
         'Saya sudah melakukan registrasi webinar dan ingin mengonfirmasi pendaftaran untuk mendapatkan TIKET PRIORITAS.\n\n' +
@@ -299,7 +307,6 @@
       const waBtn = document.getElementById('waBtn');
       waBtn.href = waUrl;
 
-      // Tembak Meta Pixel event Contact saat tombol WA diklik
       waBtn.addEventListener('click', function () {
         if (typeof fbq === 'function') {
           fbq('track', 'Contact', {
