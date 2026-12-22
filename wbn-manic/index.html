@@ -363,28 +363,33 @@
       color: var(--navy2);
     }
 
-    /* Form Box */
-    .form-section { padding: 40px 0 56px; background: var(--white); }
+    /* Form Box (Nuansa Hijau Islami) */
+    .form-section {
+      padding: 44px 0 56px;
+      background: linear-gradient(180deg, #ECFDF5 0%, #F0FDF4 100%);
+      border-top: 1px solid #BBF7D0;
+    }
     .form-card {
       background: var(--white);
-      border: 2px solid var(--navy);
+      border: 2px solid #047857;
       border-radius: 18px;
       padding: 28px 20px;
-      box-shadow: 0 20px 44px rgba(10, 26, 47, 0.1);
+      box-shadow: 0 20px 44px rgba(4, 120, 87, 0.14);
     }
     @media (min-width: 640px) { .form-card { padding: 34px 32px; } }
     .form-header { text-align: center; margin-bottom: 22px; }
     .form-header .pill {
       display: inline-block;
-      background: var(--yellow);
-      color: var(--navy);
+      background: #DCFCE7;
+      color: #166534;
+      border: 1px solid #86EFAC;
       font-size: 12px;
       font-weight: 800;
       padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 10px;
     }
-    .form-header h2 { font-size: 22px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .form-header h2 { font-size: 22px; font-weight: 800; color: #064E3B; margin-bottom: 6px; }
     .form-header p { font-size: 14px; color: var(--muted); }
 
     .field { margin-bottom: 18px; }
@@ -392,7 +397,7 @@
       display: block;
       font-size: 14px;
       font-weight: 700;
-      color: var(--navy);
+      color: #064E3B;
       margin-bottom: 7px;
     }
     .field input[type="text"],
@@ -407,8 +412,8 @@
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
     .field input:focus {
-      border-color: var(--cyan);
-      box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.15);
+      border-color: #059669;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.16);
     }
     .hint { font-size: 12px; color: var(--muted); margin-top: 5px; }
 
@@ -433,10 +438,10 @@
       transition: all 0.15s ease;
     }
     .kelas-option input:checked + label {
-      background: var(--cyan-l);
-      border-color: var(--cyan);
-      color: var(--navy);
-      box-shadow: 0 0 0 2px rgba(8, 145, 178, 0.18);
+      background: #ECFDF5;
+      border-color: #059669;
+      color: #064E3B;
+      box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.2);
     }
 
     .error-msg {
@@ -453,7 +458,7 @@
 
     .btn-submit {
       width: 100%;
-      background: var(--cyan);
+      background: linear-gradient(180deg, #16A34A 0%, #047857 100%);
       color: var(--white);
       border: none;
       border-radius: 12px;
@@ -462,10 +467,10 @@
       font-size: 16px;
       font-weight: 800;
       cursor: pointer;
-      box-shadow: 0 10px 22px rgba(8, 145, 178, 0.28);
-      transition: background 0.15s ease, transform 0.15s ease;
+      box-shadow: 0 10px 22px rgba(4, 120, 87, 0.28);
+      transition: opacity 0.15s ease, transform 0.15s ease;
     }
-    .btn-submit:hover { background: var(--cyan-d); transform: translateY(-1px); }
+    .btn-submit:hover { opacity: 0.95; transform: translateY(-1px); }
     .btn-submit:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
 
     .cs-note {
