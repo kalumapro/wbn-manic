@@ -273,7 +273,7 @@
       let tiket = (params.get('tiket') || stored.ticket || '').trim();
 
       if (!tiket) {
-        const num = Math.floor(Math.random() * (9999 - 100 + 1)) + 100;
+        const num = Math.floor(Math.random() * (999 - 100 + 1)) + 100;
         tiket = 'MANIC-' + String(num).padStart(4, '0');
       }
 
