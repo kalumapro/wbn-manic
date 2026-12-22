@@ -119,12 +119,22 @@
     }
     .nav-cta:hover { background: var(--cyan-d); }
 
-    /* Hero (BLC White -> Ice Cyan style) */
+    /* Hero (BLC White -> Ice Cyan + subtle Islamic geometric pattern) */
     .hero {
-      background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 60%, #F4FBFD 100%);
+      background-color: #F4FBFD;
+      background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.9) 55%, rgba(230,246,250,0.92) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%230891B2' stroke-width='1' stroke-opacity='0.14'%3E%3Cpolygon points='40,4 50,30 76,40 50,50 40,76 30,50 4,40 30,30'/%3E%3Crect x='18' y='18' width='44' height='44'/%3E%3Crect x='18' y='18' width='44' height='44' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
       padding: 36px 0 46px;
       border-bottom: 1px solid var(--line);
       text-align: center;
+    }
+    .salam-line {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--cyan-d);
+      margin-bottom: 10px;
+      letter-spacing: 0.01em;
     }
     .badge {
       display: inline-flex;
@@ -531,10 +541,11 @@
 
   <header class="hero">
     <div class="container">
-      <div class="badge">🎓 WEBINAR EKSKLUSIF ORANG TUA &amp; SISWA SMP/MTs (GRATIS)</div>
-      <h1>Jangan Tunggu Mepet Seleksi! Strategi Terukur Lolos <span class="hl">MAN Insan Cendekia 2027</span></h1>
+      <div class="badge">🌙 WEBINAR PENDIDIKAN ISLAM UNGGULAN — GRATIS</div>
+      <div class="salam-line">Assalamu'alaikum Ayah &amp; Bunda • Mencetak Generasi Unggul IPTEK &amp; IMTAK</div>
+      <h1>Jangan Tunggu Mepet Seleksi! Strategi Terukur Lolos <span class="hl">MAN Insan Cendekia</span></h1>
       <p>
-        Seleksi <strong>SNMB MAN Insan Cendekia</strong> menuntut kesiapan matang jauh sebelum hari tes—mulai dari strategi memilih jalur masuk hingga penguasaan soal penalaran tingkat tinggi. Bersama <strong>Bintaro Learning Center (BLC)</strong>, susun langkah persiapan terarah untuk siswa kelas 7, 8, maupun 9.
+        MAN Insan Cendekia adalah madrasah unggulan berasrama yang memadukan sains, teknologi, dan akhlak Islami. Bersama <strong>Bintaro Learning Center (BLC)</strong>, susun langkah persiapan SNMB sejak kelas 7, 8, maupun 9.
       </p>
 
       <div class="urgency-pill">
@@ -705,7 +716,7 @@
 
   <footer>
     <div class="container">
-      &copy; 2026–2027 <strong>Bintaro Learning Center (BLC)</strong> • Program Persiapan SNMB MAN IC • titako.web.id
+      &copy; 2026–2027 <strong>Bintaro Learning Center (BLC)</strong> • Program Persiapan SNMB MAN IC
     </div>
   </footer>
 
